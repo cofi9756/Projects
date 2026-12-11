@@ -1,0 +1,20 @@
+
+Defeat
+---------------------------
+|	Status		|
+---------------------------
+| Rooms Cleared: 0 | Keys: 0 | Wizard Anger: 2
+---------------------------
+|	Inventory	|
+---------------------------
+|    Gold     | 57
+| Ingredients | 15
+|   Cookware  | 
+|   Weapons   | C: 3 S: 0 R: 0 B: 0 L: 0
+|    Armor    | 3
+|  Treasures  | R: 0 N: 0 B: 0 C: 0 G: 0
+---------------------------
+|	Party		|
+---------------------------
+1
+
